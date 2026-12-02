@@ -36,6 +36,7 @@ def apply_policy(
     missing = set(policy) - set(df.columns)
     if missing:
         raise KeyError(f"policy references columns not in the frame: {sorted(missing)}")
+
     def masker(strategy: Strategy) -> Any:
         def mask_one(value: object) -> object:
             if value is None or (isinstance(value, float) and math.isnan(value)):
