@@ -5,6 +5,8 @@
 ![Dependencies](https://img.shields.io/badge/core%20dependencies-0-success)
 ![License](https://img.shields.io/badge/license-MIT-informational)
 
+<img src="docs/cover.png" alt="pii-guard" width="100%">
+
 Find, mask and tokenize personal data in text and tables, with Brazilian identifiers treated as first-class: **CPF and CNPJ are validated by their check digits**, not just matched by shape.
 
 ```python
@@ -106,6 +108,16 @@ pytest && ruff check . && mypy
 ```
 
 All test data is synthetic and generated at runtime.
+
+## Related writing
+
+- [Removing PII from analytical queries without slowing teams down](https://renato425636.github.io/blog/pii-nas-consultas/)
+
+## Author
+
+**Renato Parente**, Data Engineer · São Paulo, Brazil
+
+[Portfolio](https://renato425636.github.io/) · [Blog](https://renato425636.github.io/blog/) · [LinkedIn](https://linkedin.com/in/renato-assis-schiavon-parente) · [GitHub](https://github.com/Renato425636) · renatoassisparente@gmail.com
 
 ## License
 
