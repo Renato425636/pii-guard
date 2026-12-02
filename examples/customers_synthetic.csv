@@ -1,0 +1,11 @@
+customer_id,cpf,email,phone,state
+c000,526.018.159-06,cliente0@example.com,(11) 91950-9313,RJ
+c001,016.613.186-57,cliente1@example.com,(11) 91968-3028,RJ
+c002,909.960.308-83,cliente2@example.com,(11) 93181-5744,PR
+c003,281.948.219-83,cliente3@example.com,(11) 94078-7101,SP
+c004,819.093.786-31,cliente4@example.com,(11) 96146-8628,PR
+c005,543.231.948-97,cliente5@example.com,(11) 99111-6627,PR
+c006,491.186.252-15,cliente6@example.com,(11) 99011-7909,SP
+c007,189.555.979-08,cliente7@example.com,(11) 98474-2126,SP
+c008,471.049.746-01,cliente8@example.com,(11) 96685-1369,PR
+c009,529.170.342-38,cliente9@example.com,(11) 95056-7519,PR

@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pii-guard"
+version = "0.1.0"
+description = "Find, mask and tokenize personal data (CPF, CNPJ, e-mail, phone, cards) in text and tables."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Renato Assis Schiavon Parente" }]
+keywords = ["pii", "lgpd", "data-masking", "tokenization", "data-governance"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Intended Audience :: Developers",
+]
+dependencies = []
+
+[project.optional-dependencies]
+pandas = ["pandas>=2.1"]
+dev = ["pandas>=2.1", "pytest>=8", "pytest-cov>=5", "hypothesis>=6.100", "ruff>=0.6", "mypy>=1.11", "pandas-stubs"]
+
+[project.scripts]
+pii-guard = "pii_guard.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pii_guard"]
+
+[tool.pytest.ini_options]
+addopts = "-q --cov=pii_guard --cov-report=term-missing --cov-fail-under=90"
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF", "PL"]
+ignore = ["PLR2004", "PLR0913"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+mypy_path = "src"
+packages = ["pii_guard"]
